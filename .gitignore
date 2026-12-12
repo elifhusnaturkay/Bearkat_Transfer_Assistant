@@ -24,3 +24,9 @@ videoframe_579.png
 # keep the whole bundle out of git rather than the pushed public repo.
 shsu-transfer-sohbet-aray-z/
 *.zip
+
+# mac-setup: yerel/gereksiz dosyalar
+.ipynb_checkpoints/
+.idea/
+0728.mp4
+0728(1).mp4
